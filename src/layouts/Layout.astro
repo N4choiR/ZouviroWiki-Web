@@ -1,4 +1,4 @@
-﻿---
+---
 import "../styles/global.css";
 
 interface Props {
@@ -18,12 +18,14 @@ const {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#070811" />
-    <link rel="icon" type="image/png" href="/zouviro-logo.png" />
+    <link rel="icon" type="image/png" href={`${import.meta.env.BASE_URL}zouviro-logo.png`} />
     <meta name="description" content={description} />
     <title>{title}</title>
   </head>
   <body>
-    <slot />
+    <div class="site-canvas">
+      <slot />
+    </div>
   </body>
 </html>
 
