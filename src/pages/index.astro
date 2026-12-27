@@ -1,0 +1,158 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Zouviro Wiki | Beyond Knowledge"
+  description="Discover the Zouviro ecosystem. Knowledge, technology and community in one place."
+>
+  <main class="hero-bg relative min-h-screen overflow-hidden">
+
+    <div class="grid-overlay pointer-events-none absolute inset-0"></div>
+
+    <div class="pointer-events-none absolute left-[-180px] top-[30%] h-[450px] w-[450px] rounded-full bg-violet-600/10 blur-[140px]"></div>
+    <div class="pointer-events-none absolute right-[-150px] top-[10%] h-[400px] w-[400px] rounded-full bg-cyan-400/[0.07] blur-[130px]"></div>
+
+    <!-- NAVBAR -->
+    <header class="relative z-20">
+      <nav class="mx-auto flex h-24 max-w-[1400px] items-center justify-between px-6 lg:px-12">
+
+        <a href="/" class="flex items-center gap-3">
+          <div class="brand-mark flex h-11 w-11 items-center justify-center rounded-xl overflow-hidden">
+            <img src="/zouviro-logo.png" alt="Zouviro Logo" class="h-full w-full object-contain" />
+          </div>
+          <div>
+            <div class="text-lg font-bold tracking-[.12em]">ZOUVIRO</div>
+            <div class="mt-0.5 text-[9px] tracking-[.3em] text-slate-500">WIKI PLATFORM</div>
+          </div>
+        </a>
+
+        <div class="hidden items-center gap-10 text-xs font-medium text-slate-400 md:flex">
+          <a href="#discover" class="transition hover:text-white">Discover</a>
+          <a href="#ecosystem" class="transition hover:text-white">Ecosystem</a>
+          <a href="https://t.me/ZouviroWiki" target="_blank" rel="noreferrer" class="transition hover:text-white">Telegram</a>
+        </div>
+
+        <a
+          href="https://t.me/ZouviroWiki"
+          target="_blank"
+          rel="noreferrer"
+          class="rounded-full border border-white/15 px-5 py-3 text-[11px] font-semibold tracking-wide text-white transition hover:border-violet-400 hover:bg-violet-400/10"
+        >
+          Explore Zouviro <span class="ml-2 text-violet-300">↗</span>
+        </a>
+
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="discover" class="relative z-10 mx-auto grid min-h-[calc(100vh-96px)] max-w-[1400px] items-center gap-10 px-6 pb-20 pt-12 lg:grid-cols-[1.05fr_.95fr] lg:px-12 lg:pt-0">
+
+      <!-- LEFT CONTENT -->
+      <div class="relative z-10">
+
+        <div class="eyebrow-line">
+          THE OFFICIAL ZOUVIRO PLATFORM
+        </div>
+
+        <h1 class="mt-9 max-w-[720px] text-[52px] font-bold leading-[1.12] tracking-[-.055em] sm:text-7xl xl:text-[88px]">
+          Beyond
+          <span class="gradient-text block">Knowledge.</span>
+          <span class="text-white">Beyond Limits.</span>
+        </h1>
+
+        <p class="mt-8 max-w-[510px] text-[15px] leading-8 text-slate-400 sm:text-base">
+          Discover a connected world of technology, knowledge
+          and communities. Explore the projects, find your next
+          experience and become part of something bigger.
+        </p>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+
+          <a
+            href="https://t.me/ZouviroWiki"
+            target="_blank"
+            rel="noreferrer"
+            class="primary-button inline-flex items-center gap-3 rounded-full px-8 py-4 text-sm font-bold text-white"
+          >
+            Explore the Platform
+            <span class="text-lg">↗</span>
+          </a>
+
+          <a
+            href="#ecosystem"
+            class="secondary-button inline-flex items-center gap-3 rounded-full px-8 py-4 text-sm font-semibold text-slate-200"
+          >
+            Discover More
+            <span class="text-violet-300">↓</span>
+          </a>
+
+        </div>
+
+        <div class="mt-16 flex items-center gap-5">
+          <div class="h-px w-12 bg-violet-400/70"></div>
+          <span class="text-[10px] font-semibold tracking-[.25em] text-slate-500">
+            ONE ECOSYSTEM. ENDLESS POSSIBILITIES.
+          </span>
+        </div>
+
+      </div>
+
+      <!-- RIGHT VISUAL -->
+      <div class="relative mx-auto flex aspect-square w-full max-w-[610px] items-center justify-center">
+
+        <div class="absolute h-[85%] w-[85%] rounded-full bg-violet-500/[0.07] blur-[80px]"></div>
+
+        <div class="orbit"></div>
+        <div class="orbit second"></div>
+
+        <div class="hero-object z-10">
+          <div class="object-core flex items-center justify-center"><img src="/zouviro-logo.png" alt="Zouviro Logo" class="h-full w-full object-contain drop-shadow-[0_0_35px_rgba(0,160,255,.45)]" /></div>
+        </div>
+
+        <!-- Floating information panel -->
+        <div class="floating-panel right-[-1%] top-[19%] rounded-2xl p-4 sm:right-[-2%]">
+          <div class="flex items-center gap-3">
+            <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-400/15 text-lg text-violet-300">
+              ◈
+            </div>
+            <div>
+              <div class="text-[9px] font-bold tracking-[.2em] text-slate-500">KNOWLEDGE</div>
+              <div class="mt-1 text-xs font-semibold text-white">Explore New Ideas</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-panel panel-two bottom-[18%] left-[-1%] rounded-2xl p-4 sm:left-[-2%]">
+          <div class="flex items-center gap-3">
+            <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-cyan-400/10 text-lg text-cyan-300">
+              ◎
+            </div>
+            <div>
+              <div class="text-[9px] font-bold tracking-[.2em] text-slate-500">COMMUNITY</div>
+              <div class="mt-1 text-xs font-semibold text-white">Connect & Discover</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute bottom-[5%] right-[22%] rounded-full border border-violet-300/20 bg-violet-300/[0.06] px-4 py-2 text-[9px] font-bold tracking-[.22em] text-violet-200 backdrop-blur-xl">
+          EST. ZOUVIRO
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- BOTTOM DECORATION -->
+    <div class="pointer-events-none absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-violet-400/40 to-transparent"></div>
+
+    <div class="pointer-events-none absolute bottom-8 left-12 hidden text-[9px] tracking-[.3em] text-slate-700 lg:block">
+      ZOUVIRO WIKI / OFFICIAL PLATFORM
+    </div>
+
+    <div class="pointer-events-none absolute bottom-8 right-12 hidden text-[9px] tracking-[.3em] text-slate-700 lg:block">
+      EXPLORE THE UNKNOWN
+    </div>
+
+  </main>
+</Layout>
